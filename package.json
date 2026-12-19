@@ -17,7 +17,7 @@
   },
   "homepage": "https://indiekit.paulrobertlloyd.com",
   "engines": {
-    "node": "^24"
+    "node": "^26"
   },
   "type": "module",
   "main": "indiekit.config.js",
